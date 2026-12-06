@@ -1,0 +1,10 @@
+a = int(input("masukan bil 1: "))
+b = int(input("masukan bil 2: "))
+
+print(f"perjumlahan:{a} + {b} = {a+b}")
+print(f"pengurangan:{a} - {b} = {a-b}")
+print(f"perkalian:{a} x {b} = {a*b}")
+print(f"pembagian:{a} : {b} = {a/b}")
+print(f"floor:{a} floor {b} = {a//b}")
+print(f"perpangkatan:{a} ^ {b} = {a**b}")
+print(f"modulus:{a} mod {b} = {a%b}")

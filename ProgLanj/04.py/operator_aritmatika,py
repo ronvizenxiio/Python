@@ -1,0 +1,11 @@
+julian1 = 93
+roni2 = 73
+hsl_tbh = julian1 - roni2
+
+print(f"brp hasil {julian1} - {roni2} adalah {hsl_tbh}")
+
+a = "hallo julian"
+b = 100
+hsl_kl = a * b
+
+print(f"hasil {a} * {b} = {hsl_kl}")
