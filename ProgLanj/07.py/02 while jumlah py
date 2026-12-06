@@ -1,0 +1,4 @@
+ulang = "julian gantengg"
+while ulang == "julian gantengg":
+    print("mengakui kegantengan julian")
+    ulang = input("ketik (julian gantengg) untuk mengulang: ")
