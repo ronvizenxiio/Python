@@ -1,0 +1,8 @@
+def list(nama):
+    data_nama = nama.copy()
+    for n in data_nama:
+        print(f"yang terhormat {n}")
+
+nama_nama = ["afin","roni","julian"]
+
+list(nama_nama)
